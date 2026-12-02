@@ -3,7 +3,7 @@
 // weeks: 周1..周N（N=至少一张周度表有真实数据的最大周，全空未来周已截断）；比率以数值存储（0.054 = 0.054%，96.19 = 96.19%）；空值=null。
 // 预警标记：metric.warn{dir:'gt'|'lt',thr,label} 或 metric.flagNonZero。
 window.EXP_DATA = {
- "updated": "2026-11-25",
+ "updated": "2026-12-02",
  "weeks": [
   1,
   2,
@@ -50,7 +50,8 @@ window.EXP_DATA = {
   43,
   44,
   45,
-  46
+  46,
+  47
  ],
  "groups": {
   "baoSun": {
@@ -95,8 +96,8 @@ window.EXP_DATA = {
       14108.0,
       14122.0,
       13809.0,
-      14457.0,
-      15630.0,
+      9774.0,
+      2976.0,
       16858.0,
       15804.0,
       13836.0,
@@ -110,7 +111,7 @@ window.EXP_DATA = {
       12986.0,
       13180.0,
       13223.0,
-      null,
+      12007.0,
       null,
       null,
       null,
@@ -173,7 +174,7 @@ window.EXP_DATA = {
       14,
       11,
       18,
-      null,
+      13,
       null,
       null,
       null,
@@ -221,8 +222,8 @@ window.EXP_DATA = {
       0.085,
       0.099,
       0.058,
-      0.083,
-      0.083,
+      0.123,
+      0.437,
       0.077,
       0.057,
       0.065,
@@ -236,7 +237,7 @@ window.EXP_DATA = {
       0.108,
       0.083,
       0.136,
-      null,
+      0.108,
       null,
       null,
       null,
@@ -362,7 +363,7 @@ window.EXP_DATA = {
       2.0,
       0.0,
       1.0,
-      null,
+      3.0,
       null,
       null,
       null,
@@ -410,8 +411,8 @@ window.EXP_DATA = {
       0.007,
       0.021,
       0.007,
-      0.007,
-      0.013,
+      0.01,
+      0.067,
       0.012,
       0.006,
       0.0,
@@ -425,7 +426,7 @@ window.EXP_DATA = {
       0.015,
       0.0,
       0.008,
-      null,
+      0.025,
       null,
       null,
       null,
@@ -499,7 +500,7 @@ window.EXP_DATA = {
       11232.0,
       11334.0,
       11009.0,
-      null,
+      9946.0,
       null,
       null,
       null,
@@ -562,7 +563,7 @@ window.EXP_DATA = {
       1.0,
       0.0,
       0.0,
-      null,
+      0.0,
       null,
       null,
       null,
@@ -688,7 +689,7 @@ window.EXP_DATA = {
       6158.0,
       5749.0,
       5424.0,
-      null,
+      4796.0,
       null,
       null,
       null,
@@ -751,7 +752,7 @@ window.EXP_DATA = {
       1.0,
       0.0,
       0.0,
-      null,
+      0.0,
       null,
       null,
       null,
@@ -934,6 +935,15 @@ window.EXP_DATA = {
      "投诉原因": "商家发错货",
      "核实情况": "质检报告取证照片及辅助软件可见机器实际型号是vivo X Fold 3 错误质检成vivo X Fold 3 Pro",
      "失误人员": "焦鹏"
+    },
+    {
+     "周期": "48周",
+     "渠道": "B2B",
+     "订单编码": "20261119110803802718",
+     "品类": "手机",
+     "投诉原因": "售后案例取证图有，未检出",
+     "核实情况": "售后案例拍了没选，低级失误",
+     "失误人员": "胡波山"
     }
    ]
   },
@@ -994,7 +1004,7 @@ window.EXP_DATA = {
       0.95,
       0.76,
       0.97,
-      null,
+      0.59,
       null,
       null,
       null,
@@ -1128,7 +1138,7 @@ window.EXP_DATA = {
       1.34,
       0.63,
       0.92,
-      null,
+      0.91,
       null,
       null,
       null,
@@ -1202,7 +1212,7 @@ window.EXP_DATA = {
       100.0,
       100.0,
       100.0,
-      null,
+      100.0,
       null,
       null,
       null,
@@ -1356,7 +1366,7 @@ window.EXP_DATA = {
   "chaiCu": {
    "name": "执行&挂载视频抽查（西安）",
    "src": "wiki 执行&挂载视频抽查 · 西安·月度",
-   "note": "仓=西安、是否合规=否 的月度聚合（共 26 条 / 1月–11月）；不合规次数≠0 月标红。",
+   "note": "仓=西安、是否合规=否 的月度聚合（共 26 条 / 1月–12月）；不合规次数≠0 月标红。",
    "axis": "months",
    "cols": [
     "1月",
@@ -1369,7 +1379,8 @@ window.EXP_DATA = {
     "8月",
     "9月",
     "10月",
-    "11月"
+    "11月",
+    "12月"
    ],
    "metrics": [
     {
@@ -1388,7 +1399,8 @@ window.EXP_DATA = {
       268,
       254,
       234,
-      209
+      209,
+      60
      ],
      "warn": null,
      "flagNonZero": false,
@@ -1410,7 +1422,8 @@ window.EXP_DATA = {
       1,
       0,
       1,
-      1
+      1,
+      0
      ],
      "warn": null,
      "flagNonZero": true,
@@ -1432,7 +1445,8 @@ window.EXP_DATA = {
       0.37,
       0.0,
       0.43,
-      0.48
+      0.48,
+      0.0
      ],
      "warn": null,
      "flagNonZero": false,
