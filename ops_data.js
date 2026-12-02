@@ -39103,5 +39103,270 @@ window.DASHBOARD_DATA = {
         "质量素养：拆修/质检/发货环节自检互检，问题不过夜，当班次闭环并复检留痕。"
       ]
     }
+  },
+  "2026-12-01": {
+    "date": "2026-12-01",
+    "messages": {
+      "external": {
+        "atCount": 3,
+        "replyRate": 67,
+        "replied": 2,
+        "unreplied": 1,
+        "groupCount": 13,
+        "colleagueCount": 7,
+        "perColleague": [
+          {
+            "name": "刘思凡",
+            "atCount": 1,
+            "repliedCount": 0,
+            "repliedByOthers": 1,
+            "unfollowed": 0,
+            "avgReplyTime": null,
+            "maxReplyTime": null,
+            "groups": [
+              "C2B客服&供应链能力中心异常对接群(新)"
+            ]
+          },
+          {
+            "name": "王妙星",
+            "atCount": 0,
+            "repliedCount": 0,
+            "repliedByOthers": 0,
+            "unfollowed": 0,
+            "avgReplyTime": null,
+            "maxReplyTime": null,
+            "groups": []
+          },
+          {
+            "name": "杨凡凡",
+            "atCount": 2,
+            "repliedCount": 1,
+            "repliedByOthers": 0,
+            "unfollowed": 1,
+            "avgReplyTime": 86.0,
+            "maxReplyTime": 86.0,
+            "groups": [
+              "加盟调拨异常沟通群西安"
+            ]
+          },
+          {
+            "name": "马红霞",
+            "atCount": 0,
+            "repliedCount": 1,
+            "repliedByOthers": 0,
+            "unfollowed": 0,
+            "avgReplyTime": 22.0,
+            "maxReplyTime": 22.0,
+            "groups": []
+          },
+          {
+            "name": "赵豫思",
+            "atCount": 0,
+            "repliedCount": 0,
+            "repliedByOthers": 0,
+            "unfollowed": 0,
+            "avgReplyTime": null,
+            "maxReplyTime": null,
+            "groups": []
+          },
+          {
+            "name": "洪朵",
+            "atCount": 0,
+            "repliedCount": 0,
+            "repliedByOthers": 0,
+            "unfollowed": 0,
+            "avgReplyTime": null,
+            "maxReplyTime": null,
+            "groups": []
+          },
+          {
+            "name": "张霞霞",
+            "atCount": 0,
+            "repliedCount": 0,
+            "repliedByOthers": 0,
+            "unfollowed": 0,
+            "avgReplyTime": null,
+            "maxReplyTime": null,
+            "groups": []
+          }
+        ],
+        "replyDetails": [
+          {
+            "group": "加盟调拨异常沟通群西安",
+            "atPerson": "杨凡凡",
+            "atTime": "2026-12-01 13:17",
+            "actualReplier": "杨凡凡",
+            "responseMin": 86.0,
+            "status": "已回复"
+          },
+          {
+            "group": "加盟调拨异常沟通群西安",
+            "atPerson": "杨凡凡",
+            "atTime": "2026-12-01 15:24",
+            "actualReplier": "",
+            "responseMin": 0,
+            "status": "未跟进"
+          },
+          {
+            "group": "C2B客服&供应链能力中心异常对接群(新)",
+            "atPerson": "刘思凡",
+            "atTime": "2026-12-01 08:44",
+            "actualReplier": "马红霞",
+            "responseMin": 22.0,
+            "status": "已回复"
+          }
+        ]
+      },
+      "internal": {
+        "sevenSent": 57,
+        "groupCount": 11,
+        "sevenShare": 45,
+        "topSender": {
+          "name": "杨凡凡",
+          "count": 22
+        },
+        "per_user": {
+          "杨凡凡": 22,
+          "马红霞": 18,
+          "张霞霞": 10,
+          "刘思凡": 5,
+          "王妙星": 2
+        },
+        "perColleague": [
+          {
+            "name": "刘思凡",
+            "sent": 5,
+            "groups": [
+              "美美桑内"
+            ]
+          },
+          {
+            "name": "王妙星",
+            "sent": 2,
+            "groups": [
+              "美美桑内",
+              "抖音业务"
+            ]
+          },
+          {
+            "name": "杨凡凡",
+            "sent": 22,
+            "groups": [
+              "取退货群",
+              "西太兰体验运营沟通交流群",
+              "异常处理自己人",
+              "美美桑内",
+              "西安异常"
+            ]
+          },
+          {
+            "name": "马红霞",
+            "sent": 18,
+            "groups": [
+              "取退货群",
+              "西太兰体验运营沟通交流群",
+              "异常处理自己人",
+              "美美桑内",
+              "西安异常"
+            ]
+          },
+          {
+            "name": "赵豫思",
+            "sent": 0,
+            "groups": []
+          },
+          {
+            "name": "洪朵",
+            "sent": 0,
+            "groups": []
+          },
+          {
+            "name": "张霞霞",
+            "sent": 10,
+            "groups": [
+              "取退货群",
+              "西太兰体验运营沟通交流群",
+              "异常处理自己人",
+              "西安sup主力部队"
+            ]
+          }
+        ]
+      }
+    },
+    "ops": {
+      "processing": {
+        "异常上下架量": 28,
+        "对外对接(电话)": 17,
+        "对外对接(微信/企微)": 6,
+        "异常处理量": 27,
+        "外呼量": 8,
+        "视频调取量": 49
+      },
+      "workOrder": {
+        "total": 9,
+        "西安": 6,
+        "太原": 3,
+        "兰州": 0
+      },
+      "douyinAudit": 0,
+      "pickupReturn": 49
+    },
+    "warning": {
+      "date": "2026-12-02",
+      "total": 1,
+      "byType": {
+        "催质检": 1
+      },
+      "records": [
+        {
+          "itemId": "20261128102445571414",
+          "type": "催质检",
+          "timeout": "24-48H",
+          "reason": "耳机耳麦，30号调拨常州，今早派送中JDVB73778996835",
+          "center": "西安"
+        }
+      ],
+      "source": "预警未处理明细"
+    },
+    "qualityCheck": {
+      "newCount": 2,
+      "totalChecks": 16,
+      "improvement": "当日检出素养问题 2 条（含问题描述），须当班次整改闭环。",
+      "records": [
+        {
+          "date": "2026-12-01",
+          "team": "抽检",
+          "point": "工艺sw素养",
+          "owner": "岳乐",
+          "issue": "质检失误，机器无线可正常连接，取证图显示无线已连接，质检报告给无线无法连接",
+          "issueField": "问题描述",
+          "hasImage": true
+        },
+        {
+          "date": "2026-12-01",
+          "team": "发货",
+          "point": "工艺sw素养",
+          "owner": "王飞",
+          "issue": "机器打包时装反密封袋，20260925190645430601与20261022205317217012互相装反",
+          "issueField": "问题描述",
+          "hasImage": true
+        }
+      ],
+      "lastRecord": {
+        "date": "2026-12-01",
+        "team": "发货",
+        "point": "工艺sw素养",
+        "owner": "王飞",
+        "issue": "机器打包时装反密封袋，20260925190645430601与20261022205317217012互相装反",
+        "issueField": "问题描述",
+        "hasImage": true
+      },
+      "improvementPlan": [
+        "5S 现场：物料/工具/机器定置定位，通道无杂物，工位每日班前班后整理，问题图片即整改证据。",
+        "基本素养：按规定着装挂牌、按标准作业流程操作，不简化、不跳步，关键动作有自检确认。",
+        "安全素养：用电/设备/搬运安全合规，发现隐患立即上报并隔离，杜绝带病作业。",
+        "质量素养：拆修/质检/发货环节自检互检，问题不过夜，当班次闭环并复检留痕。"
+      ]
+    }
   }
 };
