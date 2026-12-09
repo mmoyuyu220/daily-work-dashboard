@@ -40862,17 +40862,38 @@ window.DASHBOARD_DATA = {
       "pickupReturn": 0
     },
     "warning": {
-      "date": "2026-12-09",
-      "total": 1,
+      "date": "2026-12-08",
+      "total": 4,
       "byType": {
-        "揽收预警": 1
+        "催质检": 4
       },
       "records": [
         {
-          "itemId": "20261111140559062381",
-          "type": "揽收预警",
-          "timeout": "2-5天",
-          "reason": "20261111140559062381发货面单贴错两单已拦截发回，揽收快递员未看报错消息导致两单全部被揽收，今天拦截到货后补发。",
+          "itemId": "20261204174129576901",
+          "type": "催质检",
+          "timeout": "24-48H",
+          "reason": "耳机/耳麦调拨常州仓，12.6西安已出库，目前派送中，出库单号：JDVB74122083383",
+          "center": "西安"
+        },
+        {
+          "itemId": "20261204174129650322",
+          "type": "催质检",
+          "timeout": "24-48H",
+          "reason": "耳机/耳麦调拨常州仓，12.6西安已出库，目前派送中，出库单号：JDVB74122083383",
+          "center": "西安"
+        },
+        {
+          "itemId": "20261204174129724877",
+          "type": "催质检",
+          "timeout": "24-48H",
+          "reason": "耳机/耳麦调拨常州仓，12.6西安已出库，目前派送中，出库单号：JDVB74122083383",
+          "center": "西安"
+        },
+        {
+          "itemId": "20261204174129794027",
+          "type": "催质检",
+          "timeout": "24-48H",
+          "reason": "耳机/耳麦调拨常州仓，12.6西安已出库，目前派送中，出库单号：JDVB74122083383",
           "center": "西安"
         }
       ],
@@ -41396,6 +41417,62 @@ window.DASHBOARD_DATA = {
         "安全素养：用电/设备/搬运安全合规，发现隐患立即上报并隔离，杜绝带病作业。",
         "质量素养：拆修/质检/发货环节自检互检，问题不过夜，当班次闭环并复检留痕。"
       ]
+    }
+  },
+  "2026-12-09": {
+    "date": "2026-12-09",
+    "messages": {
+      "external": {
+        "atCount": 0,
+        "replyRate": 0,
+        "replied": 0,
+        "unreplied": 0,
+        "groupCount": 0,
+        "colleagueCount": 0,
+        "perColleague": [],
+        "replyDetails": []
+      },
+      "internal": {
+        "sevenSent": 0,
+        "groupCount": 0,
+        "perColleague": []
+      }
+    },
+    "ops": {
+      "processing": {},
+      "workOrder": {
+        "total": 0,
+        "西安": 0,
+        "太原": 0,
+        "兰州": 0
+      },
+      "douyinAudit": 0,
+      "pickupReturn": 0
+    },
+    "warning": {
+      "date": "2026-12-09",
+      "total": 1,
+      "byType": {
+        "揽收预警": 1
+      },
+      "records": [
+        {
+          "itemId": "20261111140559062381",
+          "type": "揽收预警",
+          "timeout": "2-5天",
+          "reason": "20261111140559062381发货面单贴错两单已拦截发回，揽收快递员未看报错消息导致两单全部被揽收，今天拦截到货后补发。",
+          "center": "西安"
+        }
+      ],
+      "source": "预警未处理明细"
+    },
+    "qualityCheck": {
+      "newCount": 0,
+      "totalChecks": 0,
+      "records": [],
+      "lastRecord": null,
+      "improvementPlan": [],
+      "improvement": ""
     }
   }
 };
