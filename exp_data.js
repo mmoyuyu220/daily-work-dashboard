@@ -3,7 +3,7 @@
 // weeks: 周1..周N（N=至少一张周度表有真实数据的最大周，全空未来周已截断）；比率以数值存储（0.054 = 0.054%，96.19 = 96.19%）；空值=null。
 // 预警标记：metric.warn{dir:'gt'|'lt',thr,label} 或 metric.flagNonZero。
 window.EXP_DATA = {
- "updated": "2026-12-02",
+ "updated": "2026-12-09",
  "weeks": [
   1,
   2,
@@ -51,7 +51,8 @@ window.EXP_DATA = {
   44,
   45,
   46,
-  47
+  47,
+  48
  ],
  "groups": {
   "baoSun": {
@@ -112,7 +113,7 @@ window.EXP_DATA = {
       13180.0,
       13223.0,
       12007.0,
-      null,
+      12460.0,
       null,
       null,
       null,
@@ -175,7 +176,7 @@ window.EXP_DATA = {
       11,
       18,
       13,
-      null,
+      12,
       null,
       null,
       null,
@@ -238,7 +239,7 @@ window.EXP_DATA = {
       0.083,
       0.136,
       0.108,
-      null,
+      0.096,
       null,
       null,
       null,
@@ -364,7 +365,7 @@ window.EXP_DATA = {
       0.0,
       1.0,
       3.0,
-      null,
+      2.0,
       null,
       null,
       null,
@@ -427,7 +428,7 @@ window.EXP_DATA = {
       0.0,
       0.008,
       0.025,
-      null,
+      0.016,
       null,
       null,
       null,
@@ -1005,7 +1006,7 @@ window.EXP_DATA = {
       0.76,
       0.97,
       0.59,
-      null,
+      0.93,
       null,
       null,
       null,
@@ -1072,7 +1073,7 @@ window.EXP_DATA = {
       1.12,
       1.08,
       null,
-      null,
+      0.87,
       null,
       null,
       null,
@@ -1139,7 +1140,7 @@ window.EXP_DATA = {
       0.63,
       0.92,
       0.91,
-      null,
+      0.93,
       null,
       null,
       null,
@@ -1213,7 +1214,7 @@ window.EXP_DATA = {
       100.0,
       100.0,
       100.0,
-      null,
+      100.0,
       null,
       null,
       null,
@@ -1280,7 +1281,7 @@ window.EXP_DATA = {
       100.0,
       null,
       null,
-      null,
+      100.0,
       null,
       null,
       null,
@@ -1400,7 +1401,7 @@ window.EXP_DATA = {
       254,
       234,
       209,
-      60
+      101
      ],
      "warn": null,
      "flagNonZero": false,
