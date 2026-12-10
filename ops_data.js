@@ -41118,20 +41118,10 @@ window.DASHBOARD_DATA = {
       "pickupReturn": 19
     },
     "warning": {
-      "date": "2026-12-09",
-      "total": 1,
-      "byType": {
-        "揽收预警": 1
-      },
-      "records": [
-        {
-          "itemId": "20261111140559062381",
-          "type": "揽收预警",
-          "timeout": "2-5天",
-          "reason": "20261111140559062381发货面单贴错两单已拦截发回，揽收快递员未看报错消息导致两单全部被揽收，今天拦截到货后补发。",
-          "center": "西安"
-        }
-      ],
+      "date": "2026-12-06",
+      "total": 0,
+      "byType": {},
+      "records": [],
       "source": "预警未处理明细"
     },
     "qualityCheck": {
@@ -41381,20 +41371,10 @@ window.DASHBOARD_DATA = {
       "pickupReturn": 59
     },
     "warning": {
-      "date": "2026-12-09",
-      "total": 1,
-      "byType": {
-        "揽收预警": 1
-      },
-      "records": [
-        {
-          "itemId": "20261111140559062381",
-          "type": "揽收预警",
-          "timeout": "2-5天",
-          "reason": "20261111140559062381发货面单贴错两单已拦截发回，揽收快递员未看报错消息导致两单全部被揽收，今天拦截到货后补发。",
-          "center": "西安"
-        }
-      ],
+      "date": "2026-12-07",
+      "total": 0,
+      "byType": {},
+      "records": [],
       "source": "预警未处理明细"
     },
     "qualityCheck": {
