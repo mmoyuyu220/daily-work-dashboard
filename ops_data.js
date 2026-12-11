@@ -41403,56 +41403,290 @@ window.DASHBOARD_DATA = {
     "date": "2026-12-09",
     "messages": {
       "external": {
-        "atCount": 0,
-        "replyRate": 0,
-        "replied": 0,
-        "unreplied": 0,
-        "groupCount": 0,
-        "colleagueCount": 0,
-        "perColleague": [],
-        "replyDetails": []
+        "atCount": 10,
+        "replyRate": 70,
+        "replied": 7,
+        "unreplied": 3,
+        "groupCount": 13,
+        "colleagueCount": 7,
+        "perColleague": [
+          {
+            "name": "刘思凡",
+            "atCount": 0,
+            "repliedCount": 0,
+            "repliedByOthers": 0,
+            "unfollowed": 0,
+            "avgReplyTime": null,
+            "maxReplyTime": null,
+            "groups": []
+          },
+          {
+            "name": "王妙星",
+            "atCount": 1,
+            "repliedCount": 0,
+            "repliedByOthers": 0,
+            "unfollowed": 1,
+            "avgReplyTime": null,
+            "maxReplyTime": null,
+            "groups": [
+              "供应链能力中心&顾问&异常协作群"
+            ]
+          },
+          {
+            "name": "杨凡凡",
+            "atCount": 3,
+            "repliedCount": 4,
+            "repliedByOthers": 0,
+            "unfollowed": 1,
+            "avgReplyTime": 13.8,
+            "maxReplyTime": 39.0,
+            "groups": [
+              "供应链能力中心&顾问&异常协作群",
+              "加盟调拨异常沟通群西安"
+            ]
+          },
+          {
+            "name": "马红霞",
+            "atCount": 2,
+            "repliedCount": 0,
+            "repliedByOthers": 1,
+            "unfollowed": 1,
+            "avgReplyTime": null,
+            "maxReplyTime": null,
+            "groups": [
+              "供应链能力中心&顾问&异常协作群",
+              "加盟调拨异常沟通群西安"
+            ]
+          },
+          {
+            "name": "赵豫思",
+            "atCount": 0,
+            "repliedCount": 0,
+            "repliedByOthers": 0,
+            "unfollowed": 0,
+            "avgReplyTime": null,
+            "maxReplyTime": null,
+            "groups": []
+          },
+          {
+            "name": "洪朵",
+            "atCount": 0,
+            "repliedCount": 0,
+            "repliedByOthers": 0,
+            "unfollowed": 0,
+            "avgReplyTime": null,
+            "maxReplyTime": null,
+            "groups": []
+          },
+          {
+            "name": "张霞霞",
+            "atCount": 4,
+            "repliedCount": 3,
+            "repliedByOthers": 1,
+            "unfollowed": 0,
+            "avgReplyTime": 2.3,
+            "maxReplyTime": 5.0,
+            "groups": [
+              "加盟调拨异常沟通群西安",
+              "C端小仓-客服对接群"
+            ]
+          }
+        ],
+        "replyDetails": [
+          {
+            "group": "供应链能力中心&顾问&异常协作群",
+            "atPerson": "杨凡凡",
+            "atTime": "2026-12-09 09:59",
+            "actualReplier": "杨凡凡",
+            "responseMin": 2.0,
+            "status": "已回复"
+          },
+          {
+            "group": "供应链能力中心&顾问&异常协作群",
+            "atPerson": "马红霞",
+            "atTime": "2026-12-09 19:32",
+            "actualReplier": "",
+            "responseMin": 0,
+            "status": "未跟进"
+          },
+          {
+            "group": "供应链能力中心&顾问&异常协作群",
+            "atPerson": "王妙星",
+            "atTime": "2026-12-09 19:32",
+            "actualReplier": "",
+            "responseMin": 0,
+            "status": "未跟进"
+          },
+          {
+            "group": "加盟调拨异常沟通群西安",
+            "atPerson": "张霞霞",
+            "atTime": "2026-12-09 09:29",
+            "actualReplier": "杨凡凡",
+            "responseMin": 39.0,
+            "status": "已回复"
+          },
+          {
+            "group": "加盟调拨异常沟通群西安",
+            "atPerson": "马红霞",
+            "atTime": "2026-12-09 10:33",
+            "actualReplier": "杨凡凡",
+            "responseMin": 7.0,
+            "status": "已回复"
+          },
+          {
+            "group": "加盟调拨异常沟通群西安",
+            "atPerson": "杨凡凡",
+            "atTime": "2026-12-09 10:33",
+            "actualReplier": "",
+            "responseMin": 0,
+            "status": "未跟进"
+          },
+          {
+            "group": "加盟调拨异常沟通群西安",
+            "atPerson": "张霞霞",
+            "atTime": "2026-12-09 11:33",
+            "actualReplier": "张霞霞",
+            "responseMin": 1.0,
+            "status": "已回复"
+          },
+          {
+            "group": "加盟调拨异常沟通群西安",
+            "atPerson": "杨凡凡",
+            "atTime": "2026-12-09 14:31",
+            "actualReplier": "杨凡凡",
+            "responseMin": 7.0,
+            "status": "已回复"
+          },
+          {
+            "group": "C端小仓-客服对接群",
+            "atPerson": "张霞霞",
+            "atTime": "2026-12-09 13:47",
+            "actualReplier": "张霞霞",
+            "responseMin": 5.0,
+            "status": "已回复"
+          },
+          {
+            "group": "C端小仓-客服对接群",
+            "atPerson": "张霞霞",
+            "atTime": "2026-12-09 13:58",
+            "actualReplier": "张霞霞",
+            "responseMin": 1.0,
+            "status": "已回复"
+          }
+        ]
       },
       "internal": {
-        "sevenSent": 0,
-        "groupCount": 0,
-        "perColleague": []
+        "sevenSent": 86,
+        "groupCount": 11,
+        "sevenShare": 52,
+        "topSender": {
+          "name": "张霞霞",
+          "count": 42
+        },
+        "per_user": {
+          "张霞霞": 42,
+          "王妙星": 17,
+          "杨凡凡": 21,
+          "刘思凡": 6
+        },
+        "perColleague": [
+          {
+            "name": "刘思凡",
+            "sent": 6,
+            "groups": [
+              "美美桑内"
+            ]
+          },
+          {
+            "name": "王妙星",
+            "sent": 17,
+            "groups": [
+              "取退货群",
+              "美美桑内",
+              "抖音业务"
+            ]
+          },
+          {
+            "name": "杨凡凡",
+            "sent": 21,
+            "groups": [
+              "取退货群",
+              "西太兰体验运营沟通交流群",
+              "美美桑内",
+              "西安异常"
+            ]
+          },
+          {
+            "name": "马红霞",
+            "sent": 0,
+            "groups": []
+          },
+          {
+            "name": "赵豫思",
+            "sent": 0,
+            "groups": []
+          },
+          {
+            "name": "洪朵",
+            "sent": 0,
+            "groups": []
+          },
+          {
+            "name": "张霞霞",
+            "sent": 42,
+            "groups": [
+              "取退货群",
+              "西太兰体验运营沟通交流群",
+              "异常处理自己人",
+              "美美桑内",
+              "西安异常"
+            ]
+          }
+        ]
       }
     },
     "ops": {
-      "processing": {},
+      "processing": {
+        "对外对接(电话)": 8,
+        "对外对接(微信/企微)": 5,
+        "外呼量": 5
+      },
       "workOrder": {
-        "total": 0,
-        "西安": 0,
-        "太原": 0,
+        "total": 6,
+        "西安": 5,
+        "太原": 1,
         "兰州": 0
       },
       "douyinAudit": 0,
       "pickupReturn": 0
     },
     "warning": {
-      "date": "2026-12-09",
-      "total": 1,
-      "byType": {
-        "揽收预警": 1
-      },
-      "records": [
-        {
-          "itemId": "20261111140559062381",
-          "type": "揽收预警",
-          "timeout": "2-5天",
-          "reason": "20261111140559062381发货面单贴错两单已拦截发回，揽收快递员未看报错消息导致两单全部被揽收，今天拦截到货后补发。",
-          "center": "西安"
-        }
-      ],
-      "source": "预警未处理明细"
+      "date": "2026-12-11",
+      "total": 0,
+      "byType": {},
+      "records": [],
+      "source": "历史预警未处理反馈记录"
     },
     "qualityCheck": {
       "newCount": 0,
-      "totalChecks": 0,
+      "totalChecks": 12,
+      "improvement": "当日未检出素养问题（最近一次检出为 2026-12-08）。",
       "records": [],
-      "lastRecord": null,
-      "improvementPlan": [],
-      "improvement": ""
+      "lastRecord": {
+        "date": "2026-12-08",
+        "team": "发货",
+        "point": "工艺sw素养",
+        "owner": "王飞",
+        "issue": "苹果手机未按SOP要求展示IMEI再打包发货",
+        "issueField": "问题描述",
+        "hasImage": true
+      },
+      "improvementPlan": [
+        "5S 现场：物料/工具/机器定置定位，通道无杂物，工位每日班前班后整理，问题图片即整改证据。",
+        "基本素养：按规定着装挂牌、按标准作业流程操作，不简化、不跳步，关键动作有自检确认。",
+        "安全素养：用电/设备/搬运安全合规，发现隐患立即上报并隔离，杜绝带病作业。",
+        "质量素养：拆修/质检/发货环节自检互检，问题不过夜，当班次闭环并复检留痕。"
+      ]
     }
   },
   "2026-12-10": {
