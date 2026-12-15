@@ -1,9 +1,9 @@
 window.ADAPTER_DATA = {
-  "updated": "2026-12-15 11:42",
+  "updated": "2026-12-16 03:10",
   "from": "2026-10-01",
-  "to": "2026-12-15",
+  "to": "2026-12-16",
   "chat": "西安仓储",
-  "totalMsgs": 2894,
+  "totalMsgs": 2930,
   "total": 15,
   "byDate": {
     "2026-10-09": 1,
