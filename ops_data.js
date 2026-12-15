@@ -42265,15 +42265,15 @@ window.DASHBOARD_DATA = {
     },
     "qualityCheck": {
       "newCount": 0,
-      "totalChecks": 9,
-      "improvement": "当日未检出素养问题（最近一次检出为 2026-12-11）。",
+      "totalChecks": 0,
+      "improvement": "当日未检出素养问题（最近一次检出为 2026-08-28）。",
       "records": [],
       "lastRecord": {
-        "date": "2026-12-11",
-        "team": "前辅助",
+        "date": "2026-08-28",
+        "team": "行政",
         "point": "5S",
-        "owner": "雅杰",
-        "issue": "桌面有多余区域划分胶带残痕",
+        "owner": "赵培",
+        "issue": "螺丝送松动，桌面倾斜",
         "issueField": "问题描述",
         "hasImage": true
       },
