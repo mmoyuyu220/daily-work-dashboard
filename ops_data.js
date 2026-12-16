@@ -43418,10 +43418,20 @@ window.DASHBOARD_DATA = {
     },
     "warning": {
       "date": "2026-12-16",
-      "total": 0,
-      "byType": {},
-      "records": [],
-      "source": "历史预警未处理反馈记录"
+      "total": 1,
+      "byType": {
+        "催质检": 1
+      },
+      "records": [
+        {
+          "itemId": "20261212124701839664",
+          "type": "催质检",
+          "timeout": "24-48H",
+          "reason": "13号兰州调拨西安机器，当前派送中SF5176554799489",
+          "center": "西安"
+        }
+      ],
+      "source": "预警未处理明细"
     },
     "qualityCheck": {
       "newCount": 2,
